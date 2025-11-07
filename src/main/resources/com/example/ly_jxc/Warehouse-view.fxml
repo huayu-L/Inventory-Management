@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<TabPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="705.0" prefWidth="1011.0" tabClosingPolicy="UNAVAILABLE" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ly_jxc.WarehouseController">
+  <tabs>
+    <Tab text="库房信息">
+      <content>
+        <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="676.0" prefWidth="1055.0">
+               <children>
+                  <TableView fx:id="tableView1" prefHeight="682.0" prefWidth="831.0">
+                    <columns>
+                        <TableColumn fx:id="WarehouseID" prefWidth="75.0" text="ID" />
+                        <TableColumn fx:id="WarehouseName" prefWidth="75.0" text="商品名" />
+                        <TableColumn fx:id="WarehouseCategory" prefWidth="75.0" text="商品类别" />
+                        <TableColumn fx:id="WarehousePurchasePrice" prefWidth="74.66661071777344" text="进价" />
+                        <TableColumn fx:id="WarehouseSellingPrice" prefWidth="84.0" text="售价" />
+                        <TableColumn fx:id="WarehouseUnitPrice" prefWidth="78.00006103515625" text="售卖方式" />
+                        <TableColumn fx:id="WarehouseStock" prefWidth="76.66671752929688" text="库存量" />
+                        <TableColumn fx:id="WarehouseUnitStock" prefWidth="80.00006103515625" text="单位" />
+                        <TableColumn fx:id="WarehouseSupplier" prefWidth="102.00006103515625" text="供应商" />
+                        <TableColumn fx:id="WarehouseTotalPrice" prefWidth="110.6666259765625" text="进价总额" />
+                    </columns>
+                  </TableView>
+                  <Button onAction="#handleOutButtonAction" layoutX="843.0" layoutY="218.0" mnemonicParsing="false" prefHeight="64.0" prefWidth="137.0" text="出库" />
+                  <Button fx:id="ExitButton" layoutX="843.0" layoutY="311.0" mnemonicParsing="false" onAction="#handleExitButtonAction" prefHeight="64.0" prefWidth="137.0" text="退出" />
+               </children></AnchorPane>
+      </content>
+    </Tab>
+    <Tab text="入库管理">
+      <content>
+        <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+               <children>
+                  <TableView prefHeight="678.0" prefWidth="677.0" fx:id="tableView2">
+                    <columns>
+                        <TableColumn fx:id="ProcurementID" prefWidth="89.3333410024643" text="采购ID" />
+                        <TableColumn fx:id="ProcurementSupplierName" prefWidth="102.66666412353516" text="供应商名" />
+                        <TableColumn fx:id="ProcurementDate" prefWidth="81.33335876464844" text="采购日期" />
+                        <TableColumn fx:id="ProcurementProductName" prefWidth="118.66668701171875" text="采购商品" />
+                        <TableColumn fx:id="ProcurementNumber" prefWidth="104.0" text="采购数量" />
+                        <TableColumn fx:id="ProcurementPrice" prefWidth="68.00003051757812" text="采购单价" />
+                        <TableColumn fx:id="ProcurementTotalPrice" prefWidth="110.0" text="采购总价" />
+                    </columns>
+                  </TableView>
+                  <Button onAction="#handleRefreshButtonAction" layoutX="677.0" layoutY="106.0" mnemonicParsing="false" prefHeight="53.0" prefWidth="139.0" text="刷新" />
+                  <Button onAction="#handleInButtonAction" layoutX="677.0" layoutY="179.0" mnemonicParsing="false" prefHeight="53.0" prefWidth="139.0" text="入库" />
+                  <Button layoutX="677.0" layoutY="257.0" mnemonicParsing="false" onAction="#handleExitButtonAction" prefHeight="53.0" prefWidth="139.0" text="退出" />
+               </children></AnchorPane>
+      </content>
+    </Tab>
+      <Tab text="出入库信息">
+        <content>
+          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+               <children>
+                  <TableView prefHeight="521.0" prefWidth="1011.0" fx:id="tableView3">
+                    <columns>
+                        <TableColumn fx:id="INOUTID" prefWidth="130.66666162014008" text="单号" />
+                        <TableColumn fx:id="INOUTName" prefWidth="163.33335876464844" text="商品名" />
+                        <TableColumn fx:id="INOUTNumber" prefWidth="115.99996948242188" text="数量" />
+                        <TableColumn fx:id="INOUTUnit" prefWidth="84.6666259765625" text="单位" />
+                        <TableColumn fx:id="INOUTINOUT" prefWidth="144.00003051757812" text="出/入库" />
+                        <TableColumn fx:id="INOUTDate" prefWidth="142.0" text="时间" />
+                        <TableColumn fx:id="INOUTwastage" prefWidth="119.33331298828125" text="损耗" />
+                        <TableColumn fx:id="INOUTOperator" prefWidth="112.666748046875" text="操作员" />
+                    </columns>
+                  </TableView>
+                  <Button layoutX="376.0" layoutY="558.0" mnemonicParsing="false" onAction="#handleExitButtonAction" prefHeight="67.0" prefWidth="233.0" text="退出" />
+               </children>
+            </AnchorPane>
+        </content>
+      </Tab>
+  </tabs>
+</TabPane>

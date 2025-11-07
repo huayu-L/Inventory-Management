@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+
+
+<Pane fx:controller="com.example.ly_jxc.ProcurementController" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="674.0" prefWidth="966.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <TableView prefHeight="674.0" prefWidth="656.0" fx:id="tableView">
+        <columns>
+            <TableColumn fx:id="idColumn" prefWidth="95.33331298828125" text="采购ID" />
+            <TableColumn fx:id="supplier_nameColumn" prefWidth="86.66665649414062" text="供应商名" />
+            <TableColumn fx:id="dateColumn" prefWidth="95.3333740234375" text="采购日期" />
+            <TableColumn fx:id="product_nameColumn" prefWidth="108.6666259765625" text="采购商品" />
+            <TableColumn fx:id="numberColumn" prefWidth="59.3333740234375" text="采购数量" />
+            <TableColumn fx:id="priceColumn" prefWidth="62.0" text="采购单价" />
+            <TableColumn fx:id="total_priceColumn" prefWidth="61.33331298828125" text="总价" />
+            <TableColumn fx:id="statusColumn" prefWidth="84.66668701171875" text="状态" />
+        </columns>
+      </TableView>
+      <Button fx:id="AllButton" layoutX="656.0" layoutY="37.0" mnemonicParsing="false" prefHeight="23.0" prefWidth="112.0" text="所有信息" />
+      <Button fx:id="FinishedButton" layoutX="656.0" layoutY="69.0" mnemonicParsing="false" prefHeight="23.0" prefWidth="112.0" text="已完成订单" />
+      <Button fx:id="UnfinishedButton" layoutX="656.0" layoutY="100.0" mnemonicParsing="false" prefHeight="23.0" prefWidth="112.0" text="未完成订单" />
+      <Button fx:id="InvalidButton" layoutX="656.0" layoutY="132.0" mnemonicParsing="false" prefHeight="23.0" prefWidth="112.0" text="作废订单" />
+      <Button onAction="#handleModifyButtonAction" layoutX="727.0" layoutY="208.0" mnemonicParsing="false" prefHeight="55.0" prefWidth="160.0" text="修改订单状态" />
+      <Button onAction="#handleAddButtonAction" layoutX="727.0" layoutY="277.0" mnemonicParsing="false" prefHeight="55.0" prefWidth="160.0" text="添加" />
+      <Button fx:id="ExitButton" onAction="#handleExitButtonAction" layoutX="737.0" layoutY="406.0" mnemonicParsing="false" prefHeight="55.0" prefWidth="141.0" style="-fx-background-color: orange;" text="退出" />
+      <ImageView fitHeight="197.0" fitWidth="312.0" layoutX="656.0" layoutY="477.0">
+         <image>
+            <Image url="@Procurement-background.jpg" />
+         </image>
+      </ImageView>
+   </children>
+</Pane>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="518.0" prefWidth="768.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ly_jxc.ManagementController">
+   <children>
+      <ImageView fitHeight="518.0" fitWidth="768.0">
+         <image>
+            <Image url="@Management-background.jpg" />
+         </image>
+      </ImageView>
+      <Button fx:id="CommodityButton" layoutY="92.0" mnemonicParsing="false" onAction="#CommodityButtonOnAction" prefHeight="63.0" prefWidth="201.0" style="-fx-background-color: cyan;" text="商品管理" />
+      <Button fx:id="WarehouseButton" layoutY="171.0" mnemonicParsing="false" onAction="#WarehouseButtonOnAction" prefHeight="63.0" prefWidth="201.0" style="-fx-background-color: cyan;" text="库房管理" />
+      <Button fx:id="ProcurementButton" layoutY="254.0" mnemonicParsing="false" onAction="#ProcurementButtonOnAction" prefHeight="63.0" prefWidth="201.0" style="-fx-background-color: cyan;" text="采购管理" />
+      <Button fx:id="SupplierButton" layoutY="339.0" mnemonicParsing="false" onAction="#SupplierButtonOnAction" prefHeight="63.0" prefWidth="201.0" style="-fx-background-color: cyan;" text="供货商管理" />
+      <Button fx:id="ExitButton" layoutX="567.0" layoutY="426.0" mnemonicParsing="false" onAction="#handleExitButton" prefHeight="63.0" prefWidth="201.0" style="-fx-background-color: red;" text="退出" />
+      <Label layoutX="392.0" layoutY="73.0" prefHeight="48.0" prefWidth="262.0" text="欢迎来到管理界面" textFill="#ff1294">
+         <font>
+            <Font size="30.0" />
+         </font>
+      </Label>
+   </children>
+</Pane>

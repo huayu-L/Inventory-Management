@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="624.0" prefWidth="968.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ly_jxc.SupplierController">
+   <children>
+      <TableView fx:id="supplierTable" prefHeight="624.0" prefWidth="582.0">
+        <columns>
+            <TableColumn fx:id="supplierName" prefWidth="131.33334350585938" text="供应商名" />
+            <TableColumn fx:id="supplierPhone" prefWidth="130.66668701171875" text="供应商电话" />
+            <TableColumn fx:id="supplierAddress" prefWidth="125.33331298828125" text="供应商地址" />
+            <TableColumn fx:id="supplierBL" prefWidth="190.0" text="供应商营业执照编号" />
+        </columns>
+      </TableView>
+      <TableView fx:id="tableView" layoutX="831.0" prefHeight="624.0" prefWidth="139.0">
+        <columns>
+          <TableColumn fx:id="warehouseName" prefWidth="137.66668701171875" text="商品名" />
+        </columns>
+      </TableView>
+      <Label layoutX="644.0" layoutY="12.0" prefHeight="31.0" prefWidth="115.0" text="输入供应商名">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <TextField fx:id="supplierNameField" layoutX="596.0" layoutY="44.0" prefHeight="48.0" prefWidth="203.0" />
+      <Button fx:id="QueryButton" layoutX="596.0" layoutY="104.0" mnemonicParsing="false" prefHeight="31.0" prefWidth="203.0" text="查看提供的商品-----》结果在这边" />
+      <Button fx:id="ExitButton" layoutX="581.0" layoutY="410.0" mnemonicParsing="false" onAction="#handleExitButtonAction" prefHeight="48.0" prefWidth="127.0" style="-fx-background-color: orange;" text="退出" />
+      <Button fx:id="RefreshButton" layoutX="581.0" layoutY="344.0" mnemonicParsing="false" prefHeight="48.0" prefWidth="127.0" text="刷新" />
+      <Button onAction="#AddSupplier" layoutX="582.0" layoutY="223.0" mnemonicParsing="false" prefHeight="48.0" prefWidth="127.0" text="添加供应商" />
+      <Button onAction="#UpdateSupplier" layoutX="581.0" layoutY="284.0" mnemonicParsing="false" prefHeight="48.0" prefWidth="127.0" text="更改供应商" />
+   </children>
+</Pane>
